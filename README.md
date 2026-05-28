@@ -1,8 +1,8 @@
-# Towards Automated COBOL-to-Java Translation
+# Towards Automated Legacy Code Modernization
 
-This repository contains the code, scripts, and results for the dissertation project "Towards Automated COBOL-to-Java Translation". The project explores automated translation techniques from COBOL to Java, including repair pipelines, refactoring strategies, and evaluation methodologies.
+This repository contains the code, scripts, and results for the research project titled "Towards Automated Legacy Code Modernization", submitted to ESEIW 2026 - ESEM track. The project explores automated translation techniques from COBOL to Java, including repair pipelines, refactoring strategies, and evaluation methodologies.
 
-The repository is organized into two main directories: `Python_Scripts` for the implementation and analysis scripts, and `Results` for the experimental outputs and data.
+The repository is organized into two main directories: `Python_Scripts` for the implementation and analysis scripts, and `Results` for the experimental outputs and data. There is also an Appendix pdf provided, which is referenced in the research paper.
 
 ---
 
@@ -73,7 +73,7 @@ To reproduce the experiments or analyze the results:
 3. Execute the scripts in the respective subdirectories as needed for Repair and Refactoring pipelines, following the details in the Methodology section of the report.
 4. Review results in the `Results/` directory
 
-For detailed methodology and research questions, refer to the dissertation document.
+For detailed methodology and research questions, refer to the research paper.
 
 ## License
 
