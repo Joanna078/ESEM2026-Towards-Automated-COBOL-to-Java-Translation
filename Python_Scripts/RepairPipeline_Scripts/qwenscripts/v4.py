@@ -15,15 +15,13 @@ from pathlib import Path
 MODEL_NAME        = "Qwen/Qwen2.5-Coder-14B-Instruct"
 MAX_ITERATIONS    = 5
 
-# Error JSON and buggy code directories (relative paths - run from dissertation folder)
-ERROR_FILE = 'Dissertation/Hybrid/Stratified_Sampling/DevAndHoldout/errors_dev_qwen.json'
-BUGGY_CODE_DIR = 'Dissertation/Functional/qwen_results'
-COBOL_DIR = 'Dissertation/Hybrid/OriginalCOBOLFiles' 
+ERROR_FILE = 'errors_dev_qwen.json'
+BUGGY_CODE_DIR = 'qwen_results'
+COBOL_DIR = 'OriginalCOBOLFiles' 
 
 
 OUTPUT_DIR        = 'strategyfour_results'
 TEMP_COMPILE_DIR = '/tmp/temp_compile'
-# Test data (input.txt / output.txt) lives alongside COBOL in COBOL_DIR/pid/
 
 TEST_RESULTS_FILE = os.path.join(OUTPUT_DIR, 'test_results.json')
 

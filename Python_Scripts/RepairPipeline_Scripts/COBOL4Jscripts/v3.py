@@ -10,13 +10,12 @@ import time
 # -------------------------------
 
 # Model selection
-MODEL_NAME = "Qwen/Qwen2.5-Coder-14B-Instruct"  # 128K context, fits in 16GB GPU
+MODEL_NAME = "Qwen/Qwen2.5-Coder-14B-Instruct"  
 
-# Error JSON and code directories (relative paths - run from dissertation folder)
-ERROR_FILE = 'Dissertation/Hybrid/Stratified_Sampling/DevAndHoldout/errors_dev_COBOL4J.json'
-BUGGY_CODE_DIR = 'Dissertation/Functional/COBOL4J_results'
+ERROR_FILE = 'errors_dev_COBOL4J.json'
+BUGGY_CODE_DIR = 'COBOL4J_results'
 
-COBOL_DIR = 'Dissertation/Hybrid/OriginalCOBOLFiles'  # Original COBOL files
+COBOL_DIR = 'OriginalCOBOLFiles'  # Original COBOL files
 
 # Output directory
 OUTPUT_DIR = 'strategythree_results'

@@ -20,8 +20,8 @@ COBOL_DIR        = 'cobol'
 SPLIT_FILE       = 'rq5_split.json'
 LIBCOBJ_JAR      = 'libcobj.jar'
 
-OUTPUT_DIR       = '/scratch0/jabraham/rq5_strategy5_results'
-TEMP_COMPILE_DIR = '/scratch0/jabraham/tmp/rq5_s5_compile'
+OUTPUT_DIR       = 'rq5_strategy5_results'
+TEMP_COMPILE_DIR = 'rq5_s5_compile'
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 os.makedirs(TEMP_COMPILE_DIR, exist_ok=True)

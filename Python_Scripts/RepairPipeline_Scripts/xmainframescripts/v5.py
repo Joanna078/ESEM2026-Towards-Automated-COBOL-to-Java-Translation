@@ -15,9 +15,9 @@ from pathlib import Path
 MODEL_NAME        = "Qwen/Qwen2.5-Coder-14B-Instruct"
 MAX_ITERATIONS    = 5
 
-ERROR_FILE = 'Dissertation/Hybrid/Stratified_Sampling/DevAndHoldout/errors_dev_xmainframe.json'  #errors_holdout_xmainframe.json if HOLDOUT RUN
-BUGGY_CODE_DIR = 'Dissertation/Functional/xmainframe_results'
-COBOL_DIR = 'Dissertation/Hybrid/OriginalCOBOLFiles' 
+ERROR_FILE = 'errors_dev_xmainframe.json'  
+BUGGY_CODE_DIR = 'xmainframe_results'
+COBOL_DIR = 'OriginalCOBOLFiles' 
 
 OUTPUT_DIR        = 'strategyfive_xresults'
 TEMP_COMPILE_DIR  = '/tmp/temp_compile'

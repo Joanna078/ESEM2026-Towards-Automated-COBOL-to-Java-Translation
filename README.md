@@ -12,7 +12,7 @@ This directory contains Jupyter notebooks and Python scripts used for data proce
 
 - **Python_Scripts/**
   - **Notebooks/**
-    - **`CodeNet.ipynb`** — Loads Project CodeNet dataset from IBM and extracts the COBOL and Java focused dataset used in the dissertation.
+    - **`CodeNet.ipynb`** — Loads Project CodeNet dataset from IBM and extracts the COBOL and Java focused dataset used in the research.
     - **`Translations.ipynb`** — Executes translations using three tools: COBOL4J, XMAiNframe-instruct-7b, and Qwen2.5-Coder-7B-Instruct.
     - **`Tests.ipynb`** — Implements the testing pipeline to evaluate functional correctness (compilation, runtime, test pass rates) and maintainability using Lizard static analysis.
     - **`BugTaxonomy.ipynb`** — Creates stratified samples for manual bug inspection, displaying COBOL source, translated Java, and error messages for analysis.

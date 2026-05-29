@@ -10,10 +10,10 @@ import time
 # -------------------------------
 
 # Model selection
-MODEL_NAME = "Qwen/Qwen2.5-Coder-14B-Instruct"  # 128K context, fits in 16GB GPU
+MODEL_NAME = "Qwen/Qwen2.5-Coder-14B-Instruct"  
 
-ERROR_FILE = 'Dissertation/Hybrid/Stratified_Sampling/DevAndHoldout/errors_dev_xmainframe.json' 
-BUGGY_CODE_DIR = 'Dissertation/Functional/xmainframe_results'
+ERROR_FILE = 'errors_dev_xmainframe.json' 
+BUGGY_CODE_DIR = 'xmainframe_results'
 
 # Output directory
 OUTPUT_DIR = 'strategytwo_xresults'
