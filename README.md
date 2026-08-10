@@ -1,6 +1,6 @@
-# On Fully Automated COBOL-To-Java Translation
+# Towards Fully Automated COBOL-To-Java Translation
 
-This repository contains the code, scripts, and results for the research project titled "On Fully Automated COBOL-To-Java Translation", submitted to ESEIW 2026 - ESEM track. The project explores automated translation techniques from COBOL to Java, including repair pipelines, refactoring strategies, and evaluation methodologies.
+This repository contains the code, scripts, and results for the research project titled "Towards Fully Automated COBOL-To-Java Translation", submitted to the 2nd International Workshop on AI for Software Modernization at ASE 2026. The project explores automated translation techniques from COBOL to Java, including repair pipelines, refactoring strategies, and evaluation methodologies.
 
 The repository is organized into two main directories: `Python_Scripts` for the implementation and analysis scripts, and `Results` for the experimental outputs and data. There is also an Appendix pdf provided, which is referenced in the research paper.
 
