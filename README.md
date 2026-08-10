@@ -9,6 +9,7 @@ The repository is organized into two main directories: `Python_Scripts` for the 
 ## Python_Scripts
 
 This directory contains Jupyter notebooks and Python scripts used for data processing, translation, testing, and analysis.
+The replication package includes the prompts and the main decoding settings used for translation by the LLMs. Both models use greedy decoding (do_sample=False), generate up to 1024 new tokens, use a repetition penalty of 1.1, and stop when the end-of-sequence token is reached. The versions of the libraries that were run were: transformers 5.14.1, torch 2.13.0, accelerate 1.14.0, tqdm 4.70.0.
 
 - **Python_Scripts/**
   - **Notebooks/**
@@ -68,7 +69,7 @@ run per tool
 
 To reproduce the experiments or analyze the results:
 
-1. Ensure you have Python and required dependencies installed. The versions of the libraries that were run were: transformers 5.14.1, torch 2.13.0, accelerate 1.14.0, tqdm 4.70.0.
+1. Ensure you have Python and required dependencies installed. 
 
 2. Run the notebooks in `Python_Scripts/` in order (starting with `CodeNet.ipynb` `Translations.ipynb` `Tests.ipynb`)
 3. Execute the scripts in the respective subdirectories as needed for Repair and Refactoring pipelines, following the details in the Methodology section of the report.
